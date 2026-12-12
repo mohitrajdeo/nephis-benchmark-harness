@@ -1,6 +1,8 @@
 # NEPHIS / Eschaton vs. Judge0: Reproducible Multi-Arch Benchmark Suite
 
-> **The 10x Faster, Drop-in Judge0 Alternative & Execution Fabric for AI Agents**  
+> **Historical local measurements on the author's hardware (2026), not hosted-service latency claims. Hosted Nephis latency figures are Not measured / not published. Thanaton hosted offering is a single-process copy-deployment design-partner preview, not a purchasable microVM plan.**
+
+> **Judge0-compatible execution engine benchmarked against Judge0 CE, Docker, and Firecracker (local measurements)**  
 > Proven apples-to-apples evaluation comparing NEPHIS Eschaton against Official Judge0 CE, Docker, and AWS Firecracker on production bare-metal hardware.
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
@@ -16,7 +18,7 @@ If you run Judge0 CE in production for coding exams, bootcamps, or AI code execu
 * **Slow Batch Cold Starts:** Running 50 test cases takes **~820ms to 2,500ms**, causing request queues to back up during campus placement drives or multi-test contest submissions.
 * **Cost:** Scaling to 1,000 concurrent students requires multi-node AWS EC2 clusters costing hundreds of dollars/month.
 
-**NEPHIS Eschaton** provides a **100% Judge0-compatible API** (`POST /submissions`, `POST /submissions/batch`) running directly on bare-metal Linux ring-0 microkernels, reducing 50-test batches to **38.2ms** with an idle footprint of just **48 MB**.
+**NEPHIS Eschaton** provides a **Judge0-compatible API surface** (`POST /submissions`, `POST /submissions/batch`) running directly on bare-metal Linux ring-0 microkernels, reducing 50-test batches to **38.2ms** with an idle footprint of just **48 MB**.
 
 ---
 
